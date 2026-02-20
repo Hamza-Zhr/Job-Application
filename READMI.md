@@ -23,6 +23,6 @@ This project is a fullstack web application developed with **Spring Boot** for t
 
 Always start the backend before the frontend.
 
-When a candidate submits an application, their CV is saved in the applicants folder, and the candidate's information is recorded in the data/candidate.json file located in the backend.
+When a candidate submits an application, their CV is saved in the applicants folder (which is created automatically in the parent Job Application folder if it does not exist), and the candidate's information is recorded in the data/candidate.json file located in the backend.
 
 
